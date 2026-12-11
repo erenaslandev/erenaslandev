@@ -1,6 +1,6 @@
 ### Eren Aslan
 
-Backend engineer working in Go on observability and SIEM data pipelines.
+Backend engineer working in Go on observability and SIEM data pipelines.<br>
 Working daily with AI coding agents: prompt engineering, agent loops, agentic tooling.
 
 #### VirtualMetric (2021–2026)
