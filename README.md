@@ -8,7 +8,7 @@ Working daily with AI coding agents: prompt engineering, agent loops, agentic to
 - **Ingestion & routing:** built collectors and targets for Kafka, NATS, syslog, NetFlow, S3 / Azure Blob / GCS, and four SQL engines
 - **Fleet control plane:** built config distribution and remote automation over NATS JetStream; mTLS, self-update with rollback
 - **Performance:** halved collector CPU, cut memory ~70%, raised throughput ~20%
-- **Testing:** wrote unit and integration tests for the pipeline; added VirtualMetric test cases and integrations to PipeBench, a benchmark of data pipeline tools
+- **Testing:** wrote unit and integration tests across the codebase; added VirtualMetric test cases and integrations to PipeBench, a benchmark of data pipeline tools
 - **Agent & director observability:** SNMP and syslog monitoring, VMware / Hyper-V inventory and events, MSSQL diagnostics, multi-OS agent builds (Windows, Linux, Solaris, BSD)
 
 `Go` · `Kafka` · `NATS` · `RabbitMQ` · `Redis` · `ClickHouse` · `Docker` · `Linux` · `Rust` (learning)
